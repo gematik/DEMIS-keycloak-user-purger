@@ -2,6 +2,17 @@
  
 # Release notes
 
+## Release 1.2.2
+- added prometheus pod annotations to helm chart
+- arranged jvm options and resource limits
+- optimized custom environment variables handling in helm chart
+- updated dependencies
+- fixed handling of falsy custom environment variables (false, 0) in helm chart
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+- updated spring-parent to 4.1.19
+- added vex documents
+- Updated minor/patch versions of dependencies
+
 ## Release 1.2.1
 - updated keycloak to 26.0.9
 - updated to SpringBoot 4
